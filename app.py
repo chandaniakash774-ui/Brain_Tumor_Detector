@@ -7,7 +7,7 @@ st.set_page_config(page_title="Brain Tumor Detection System")
 
 st.title("🧠 Brain Tumor Detection System (AI Powered)")
 
-model = tf.keras.models.load_model("model/brain_tumor_model.keras")
+model = tf.keras.models.load_model("brain_tumor_model.keras")
 
 uploaded_file = st.file_uploader(
     "Upload Brain MRI Image",
@@ -38,3 +38,4 @@ if uploaded_file is not None:
             st.success(f"✅ Prediction: **No Tumor Detected**")
 
         st.info(f"Confidence Score: **{confidence:.2f}%**")
+
